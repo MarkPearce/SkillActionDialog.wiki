@@ -1,0 +1,14 @@
+Welcome to the SkillActionDialog wiki!
+
+to use this macro
+
+1. install as a script macro to macro bar
+2. select a token
+3. click the macro
+4. select a skill and corresponding action from the pulldowns (if its a lore, select what lore)
+
+some skills are built into the system with cool chat cards for descriptions... others are not. :(
+This macro should still get the relevent skill/stat and roll it 
+
+
+
