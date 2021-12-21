@@ -10,5 +10,8 @@ to use this macro
 some skills are built into the system with cool chat cards for descriptions... others are not. :(
 This macro should still get the relevent skill/stat and roll it 
 
+Custom lore skills must include the string “-lore” to be recognized. For example Smurf-lore or Witcher-lore
+
+
 
 
